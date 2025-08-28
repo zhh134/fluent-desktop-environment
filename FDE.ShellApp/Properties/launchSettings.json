@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "FDE.ShellApp (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "FDE.ShellApp (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
